@@ -4,6 +4,6 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "barejs": "^0.2.7"
+    "barejs": "latest"
   }
 }
